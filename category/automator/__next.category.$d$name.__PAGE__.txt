@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+3:I[37155,["/_next/static/chunks/2kbva7c0cm1-1.js","/_next/static/chunks/01cyl7xlgtuba.js","/_next/static/chunks/26f43qi65f-k1.js","/_next/static/chunks/1vzz3d31_sk4k.js","/_next/static/chunks/3b88lll3g89iq.js","/_next/static/chunks/3k65e7khqjic4.js","/_next/static/chunks/29hslx3yd4rwd.js","/_next/static/chunks/1tsk9rgret_07.js","/_next/static/chunks/254lvg-d-hvlh.js","/_next/static/chunks/1xkjspq_7kesm.js","/_next/static/chunks/06v0piivy3zp5.js","/_next/static/chunks/1u7_3etq_jl6r.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":["$L2",null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"3Aan7QdmNAATVrTFrukD0"}
+5:null
+2:E{"digest":"NEXT_REDIRECT;replace;/topics/automator;308;"}
