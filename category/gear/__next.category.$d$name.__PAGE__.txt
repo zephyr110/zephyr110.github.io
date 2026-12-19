@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+3:I[37155,["/_next/static/chunks/2kbva7c0cm1-1.js","/_next/static/chunks/1y8vn0dcum9bo.js","/_next/static/chunks/1arf8297z1gbj.js","/_next/static/chunks/1ahih0ejuhih-.js","/_next/static/chunks/0lz1ok14kn1s1.js","/_next/static/chunks/1j-p52-m85xs8.js","/_next/static/chunks/1xkjspq_7kesm.js","/_next/static/chunks/1tsk9rgret_07.js","/_next/static/chunks/0z3o533t9p-2h.js","/_next/static/chunks/3k65e7khqjic4.js","/_next/static/chunks/1vzz3d31_sk4k.js","/_next/static/chunks/29hslx3yd4rwd.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":["$L2",null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"T6vQJNBdcpZCKZNbexo9s"}
+5:null
+2:E{"digest":"NEXT_REDIRECT;replace;/topics/gear;308;"}
